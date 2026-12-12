@@ -1,0 +1,16 @@
+# Go
+bin/
+*.exe
+*.test
+*.out
+coverage*
+# Node / React
+node_modules/
+dist/
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+# Secrets — never commit these
+.env
+*.kubeconfig
